@@ -18,7 +18,7 @@ jobs:
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: MohamedLouhabi
-          filename: github-metrics.svg
+          filename: metrics.svg
           template: classic
           base: header, activity, repositories
           config_timezone: Africa/Casablanca

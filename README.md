@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="github-metrics.svg" alt="GitHub metrics" />
+  <img src="metrics.svg" alt="GitHub metrics" />
 </p>
 
 <table>
