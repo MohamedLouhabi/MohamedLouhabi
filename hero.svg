@@ -235,9 +235,9 @@
 <polygon points="799.9,451.7 810.0,456.7 810.0,444.1 799.9,439.0" fill="#237c34" />
 <polygon points="810.0,456.7 820.1,451.7 820.1,439.0 810.0,444.1" fill="#1b6028" />
 <polygon points="799.9,439.0 810.0,444.1 820.1,439.0 810.0,433.9" fill="#2ea043" />
-<polygon points="879.9,425.0 890.0,430.1 890.0,410.7 879.9,405.7" fill="#ae2626" />
-<polygon points="890.0,430.1 900.1,425.0 900.1,405.7 890.0,410.7" fill="#861d1d" />
-<polygon points="879.9,405.7 890.0,410.7 900.1,405.7 890.0,400.6" fill="#e03131" />
+<polygon points="879.9,425.0 890.0,430.1 890.0,407.4 879.9,402.3" fill="#bc8e03" />
+<polygon points="890.0,430.1 900.1,425.0 900.1,402.3 890.0,407.4" fill="#916d03" />
+<polygon points="879.9,402.3 890.0,407.4 900.1,402.3 890.0,397.3" fill="#f2b705" />
 <polygon points="826.5,451.7 836.7,456.7 836.7,440.7 826.5,435.7" fill="#334db7" />
 <polygon points="836.7,456.7 846.8,451.7 846.8,435.7 836.7,440.7" fill="#273b8d" />
 <polygon points="826.5,435.7 836.7,440.7 846.8,435.7 836.7,430.6" fill="#4263eb" />
@@ -273,7 +273,7 @@
 <text x="298" y="590" font-size="20" font-weight="700" fill="#f0f6fc">0</text>
 <text x="298" y="614" font-size="15" fill="#8b949e">Forks</text>
 <line x1="500" y1="566" x2="500" y2="618" stroke="#30363d"/>
-<text x="528" y="590" font-size="20" font-weight="700" fill="#f0f6fc">108</text>
+<text x="528" y="590" font-size="20" font-weight="700" fill="#f0f6fc">115</text>
 <text x="528" y="614" font-size="15" fill="#8b949e">Contributions this year</text>
 <line x1="730" y1="566" x2="730" y2="618" stroke="#30363d"/>
 <text x="758" y="590" font-size="20" font-weight="700" fill="#f0f6fc">Dec 19, 2026</text>
