@@ -1,0 +1,51 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths: [".github/workflows/metrics.yml"]
+
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: MohamedLouhabi
+          filename: github-metrics.svg
+          template: classic
+          base: header, repositories
+          config_timezone: Africa/Casablanca
+          config_display: large
+          config_octicon: yes
+
+          # PageSpeed scores of the portfolio
+          plugin_pagespeed: yes
+          plugin_pagespeed_url: https://mohamedlouhabi.github.io/portfolio/
+
+          # 3D contributions calendar + streak
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+
+          # Coding habits: commits per hour, per day, language activity
+          plugin_habits: yes
+          plugin_habits_charts: yes
+          plugin_habits_facts: no
+          plugin_habits_days: 30
+          plugin_habits_from: 300
+
+          # Mastered technologies (icons, from starred repos' topics)
+          plugin_topics: yes
+          plugin_topics_mode: icons
+          plugin_topics_limit: 0
+
+          # Most used languages bar
+          plugin_languages: yes
+          plugin_languages_ignored: html, css, scss, batchfile, procfile
+          plugin_languages_limit: 8
