@@ -25,27 +25,23 @@ jobs:
           config_display: large
           config_octicon: yes
 
-          # PageSpeed scores of the portfolio
-          plugin_pagespeed: yes
-          plugin_pagespeed_url: https://mohamedlouhabi.github.io/portfolio/
-
           # 3D contributions calendar + streak
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
 
-          # Coding habits: commits per hour, per day, language activity
-          plugin_habits: yes
-          plugin_habits_charts: yes
-          plugin_habits_facts: no
-          plugin_habits_days: 30
-          plugin_habits_from: 300
+          # Lines of code added / removed
+          plugin_lines: yes
+          plugin_lines_history_limit: 1
+          plugin_lines_repositories_limit: 4
+          plugin_lines_sections: base
 
-          # Mastered technologies (icons, from starred repos' topics)
-          plugin_topics: yes
-          plugin_topics_mode: icons
-          plugin_topics_limit: 0
+          # Achievements
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: B
+          plugin_achievements_limit: 8
 
           # Most used languages bar
           plugin_languages: yes
-          plugin_languages_ignored: html, css, scss, batchfile, procfile
+          plugin_languages_ignored: html, css, scss, batchfile, procfile, smarty
           plugin_languages_limit: 8
