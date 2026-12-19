@@ -28,12 +28,6 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" height="48" alt="Tools" />
 </p>
 
-## GitHub Analytics
-
-<p align="center">
-  <img src="stats.svg" alt="GitHub metrics" />
-</p>
-
 ## Featured Projects
 
 <table>
