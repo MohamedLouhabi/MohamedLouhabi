@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="610" viewBox="0 0 600 610" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">
+<defs>
+  <clipPath id="thumb"><rect x="20" y="20" width="560" height="315" rx="10"/></clipPath>
+  <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0.6" stop-color="#0d1117" stop-opacity="0"/><stop offset="1" stop-color="#0d1117" stop-opacity="0.55"/></linearGradient>
+  <linearGradient id="pipeBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1730"/><stop offset="1" stop-color="#141a2e"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="599" height="609" rx="14" fill="#0d1117" stroke="#30363d"/>
+<g clip-path="url(#thumb)">
+<rect x="20" y="20" width="560" height="315" fill="url(#pipeBg)"/>
+<line x1="20" y1="20" x2="20" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="48" y1="20" x2="48" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="76" y1="20" x2="76" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="104" y1="20" x2="104" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="132" y1="20" x2="132" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="160" y1="20" x2="160" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="188" y1="20" x2="188" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="216" y1="20" x2="216" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="244" y1="20" x2="244" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="272" y1="20" x2="272" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="300" y1="20" x2="300" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="328" y1="20" x2="328" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="356" y1="20" x2="356" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="384" y1="20" x2="384" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="412" y1="20" x2="412" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="440" y1="20" x2="440" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="468" y1="20" x2="468" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="496" y1="20" x2="496" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="524" y1="20" x2="524" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="552" y1="20" x2="552" y2="335" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="20" x2="580" y2="20" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="48" x2="580" y2="48" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="76" x2="580" y2="76" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="104" x2="580" y2="104" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="132" x2="580" y2="132" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="160" x2="580" y2="160" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="188" x2="580" y2="188" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="216" x2="580" y2="216" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="244" x2="580" y2="244" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="272" x2="580" y2="272" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="300" x2="580" y2="300" stroke="#ffffff" stroke-opacity="0.04"/>
+<line x1="20" y1="328" x2="580" y2="328" stroke="#ffffff" stroke-opacity="0.04"/>
+<rect x="34" y="124" width="92" height="58" rx="10" fill="#0d1117" stroke="#8b949e" stroke-width="1.6"/>
+<text x="80" y="159.0" text-anchor="middle" font-size="15" font-weight="600" fill="#e6edf3">Events</text>
+<rect x="144" y="124" width="92" height="58" rx="10" fill="#0d1117" stroke="#e6edf3" stroke-width="1.6"/>
+<text x="190" y="159.0" text-anchor="middle" font-size="15" font-weight="600" fill="#e6edf3">Kafka</text>
+<path d="M129,153.0 h9" stroke="#58a6ff" stroke-width="2"/>
+<path d="M138,148.0 l5,5 l-5,5" stroke="#58a6ff" stroke-width="2" fill="none"/>
+<rect x="254" y="124" width="92" height="58" rx="10" fill="#0d1117" stroke="#5ec8ff" stroke-width="1.6"/>
+<text x="300" y="159.0" text-anchor="middle" font-size="15" font-weight="600" fill="#e6edf3">Data lake</text>
+<path d="M239,153.0 h9" stroke="#58a6ff" stroke-width="2"/>
+<path d="M248,148.0 l5,5 l-5,5" stroke="#58a6ff" stroke-width="2" fill="none"/>
+<rect x="364" y="124" width="92" height="58" rx="10" fill="#0d1117" stroke="#f2b705" stroke-width="1.6"/>
+<text x="410" y="159.0" text-anchor="middle" font-size="15" font-weight="600" fill="#e6edf3">Spark ML</text>
+<path d="M349,153.0 h9" stroke="#58a6ff" stroke-width="2"/>
+<path d="M358,148.0 l5,5 l-5,5" stroke="#58a6ff" stroke-width="2" fill="none"/>
+<rect x="474" y="124" width="92" height="58" rx="10" fill="#0d1117" stroke="#e03131" stroke-width="1.6"/>
+<text x="520" y="159.0" text-anchor="middle" font-size="15" font-weight="600" fill="#e6edf3">Streamlit</text>
+<path d="M459,153.0 h9" stroke="#58a6ff" stroke-width="2"/>
+<path d="M468,148.0 l5,5 l-5,5" stroke="#58a6ff" stroke-width="2" fill="none"/>
+<rect x="34" y="216" width="532" height="40" rx="10" fill="#0d1117" stroke="#30363d" stroke-dasharray="5 4"/>
+<text x="300" y="242" text-anchor="middle" font-size="15" fill="#8b949e">Airflow schedules every step</text>
+<text x="44" y="68" font-size="14" letter-spacing="2" fill="#58a6ff">ALS + FP-GROWTH RECOMMENDATIONS</text>
+<rect x="20" y="20" width="560" height="315" fill="url(#shade)"/>
+</g>
+<rect x="20.5" y="20.5" width="559" height="314" rx="10" fill="none" stroke="#30363d"/>
+<rect x="34" y="291" width="82" height="30" rx="15" fill="#0d1117" fill-opacity="0.85" stroke="#30363d"/>
+<circle cx="52" cy="306" r="5" fill="#8b949e"/>
+<text x="64" y="311" font-size="14" font-weight="700" letter-spacing="1.5" fill="#e6edf3">CODE</text>
+<rect x="28" y="364" width="5" height="54" rx="2.5" fill="#e03131"/>
+<text x="46" y="392" font-size="32" font-weight="700" fill="#f0f6fc">Reco pipeline</text>
+<text x="47" y="417" font-size="17" font-weight="600" fill="#58a6ff">Product recommendations</text>
+<text x="28" y="454" font-size="16.5" fill="#c9d1d9">Events go through Kafka into a data lake, Spark trains ALS and</text>
+<text x="28" y="478" font-size="16.5" fill="#c9d1d9">FP-Growth models, Airflow runs it all. I built the Kafka</text>
+<text x="28" y="502" font-size="16.5" fill="#c9d1d9">ingestion and the Airflow + Streamlit part.</text>
+<line x1="28" y1="540" x2="572" y2="540" stroke="#21262d"/>
+<image x="28" y="555" width="36" height="36" href="data:image/svg+xml;base64,CiAgPHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiPgogICAgCiAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwgMCkiPgogICAgICAgICAgPHN2ZyB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgdmlld0JveD0iMCAwIDI1NiAyNTYiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiByeD0iNjAiIGZpbGw9IiNBOUNCRDQiLz4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzcwMl8xNDEpIj4KPHBhdGggZD0iTTE2Mi45OTggMTM4LjY3N0MxNTUuMjE4IDEzOC42NzcgMTQ4LjI0NCAxNDIuMTI0IDE0My40NjggMTQ3LjU1TDEzMS4yMyAxMzguODg2QzEzMi41MjkgMTM1LjMxIDEzMy4yNzUgMTMxLjQ2OSAxMzMuMjc1IDEyNy40NDlDMTMzLjI3NSAxMjMuNDk5IDEzMi41NTUgMTE5LjcyMiAxMzEuMjk5IDExNi4xOTlMMTQzLjUwOSAxMDcuNjI3QzE0OC4yODUgMTEzLjAyNSAxNTUuMjQxIDExNi40NTMgMTYyLjk5OCAxMTYuNDUzQzE3Ny4zNTYgMTE2LjQ1MyAxODkuMDQgMTA0Ljc3MiAxODkuMDQgOTAuNDExMUMxODkuMDQgNzYuMDUwNSAxNzcuMzU2IDY0LjM2ODkgMTYyLjk5OCA2NC4zNjg5QzE0OC42MzkgNjQuMzY4OSAxMzYuOTU2IDc2LjA1MDUgMTM2Ljk1NiA5MC40MTExQzEzNi45NTYgOTIuOTgxNCAxMzcuMzQ0IDk1LjQ2IDEzOC4wNDEgOTcuODA3NEwxMjUuODIyIDEwNi4zODRDMTIwLjcxOCAxMDAuMDUxIDExMy4zNjggOTUuNjMwMiAxMDQuOTk1IDk0LjI4MDZWNzkuNTU0MkMxMTYuNzkxIDc3LjA3NjYgMTI1LjY4IDY2LjU5NTYgMTI1LjY4IDU0LjA3MkMxMjUuNjggMzkuNzExNCAxMTMuOTk2IDI4LjAyOTggOTkuNjM3NSAyOC4wMjk4Qzg1LjI3ODggMjguMDI5OCA3My41OTUzIDM5LjcxMTQgNzMuNTk1MyA1NC4wNzJDNzMuNTk1MyA2Ni40Mjc5IDgyLjI1MzMgNzYuNzc5NiA5My44MTM4IDc5LjQzNDFWOTQuMzUxN0M3OC4wMzY4IDk3LjEyMTEgNjYgMTEwLjg5IDY2IDEyNy40NDlDNjYgMTQ0LjA4OSA3OC4xNTYgMTU3LjkwOCA5NC4wNDY5IDE2MC41ODNWMTc2LjMzNUM4Mi4zNjgyIDE3OC45MDIgNzMuNTk1MyAxODkuMzE3IDczLjU5NTMgMjAxLjc1N0M3My41OTUzIDIxNi4xMTggODUuMjc4OCAyMjcuOCA5OS42Mzc1IDIyNy44QzExMy45OTYgMjI3LjggMTI1LjY4IDIxNi4xMTggMTI1LjY4IDIwMS43NTdDMTI1LjY4IDE4OS4zMTcgMTE2LjkwNyAxNzguOTAyIDEwNS4yMjggMTc2LjMzNVYxNjAuNTgzQzExMy4yNzEgMTU5LjIyOCAxMjAuNTQ4IDE1NC45OTYgMTI1LjcwMyAxNDguNjc1TDEzOC4wMjMgMTU3LjM5NUMxMzcuMzM5IDE1OS43MjEgMTM2Ljk1NiAxNjIuMTc1IDEzNi45NTYgMTY0LjcyQzEzNi45NTYgMTc5LjA4IDE0OC42MzkgMTkwLjc2MiAxNjIuOTk4IDE5MC43NjJDMTc3LjM1NiAxOTAuNzYyIDE4OS4wNCAxNzkuMDggMTg5LjA0IDE2NC43MkMxODkuMDQgMTUwLjM1OSAxNzcuMzU2IDEzOC42NzcgMTYyLjk5OCAxMzguNjc3Wk0xNjIuOTk4IDc3Ljc4NDZDMTY5Ljk2MSA3Ny43ODQ2IDE3NS42MjQgODMuNDUwMiAxNzUuNjI0IDkwLjQxMTFDMTc1LjYyNCA5Ny4zNzIgMTY5Ljk2MSAxMDMuMDM3IDE2Mi45OTggMTAzLjAzN0MxNTYuMDM1IDEwMy4wMzcgMTUwLjM3MiA5Ny4zNzIgMTUwLjM3MiA5MC40MTExQzE1MC4zNzIgODMuNDUwMiAxNTYuMDM1IDc3Ljc4NDYgMTYyLjk5OCA3Ny43ODQ2Wk04Ny4wMTEgNTQuMDcyQzg3LjAxMSA0Ny4xMTExIDkyLjY3NDcgNDEuNDQ2IDk5LjYzNzUgNDEuNDQ2QzEwNi42IDQxLjQ0NiAxMTIuMjY0IDQ3LjExMTEgMTEyLjI2NCA1NC4wNzJDMTEyLjI2NCA2MS4wMzI5IDEwNi42IDY2LjY5OCA5OS42Mzc1IDY2LjY5OEM5Mi42NzQ3IDY2LjY5OCA4Ny4wMTEgNjEuMDMyOSA4Ny4wMTEgNTQuMDcyWk0xMTIuMjY0IDIwMS43NTdDMTEyLjI2NCAyMDguNzE4IDEwNi42IDIxNC4zODMgOTkuNjM3NSAyMTQuMzgzQzkyLjY3NDcgMjE0LjM4MyA4Ny4wMTEgMjA4LjcxOCA4Ny4wMTEgMjAxLjc1N0M4Ny4wMTEgMTk0Ljc5NyA5Mi42NzQ3IDE4OS4xMzEgOTkuNjM3NSAxODkuMTMxQzEwNi42IDE4OS4xMzEgMTEyLjI2NCAxOTQuNzk3IDExMi4yNjQgMjAxLjc1N1pNOTkuNjM2NSAxNDUuMDU4Qzg5LjkyNTUgMTQ1LjA1OCA4Mi4wMjU1IDEzNy4xNiA4Mi4wMjU1IDEyNy40NDlDODIuMDI1NSAxMTcuNzM4IDg5LjkyNTUgMTA5LjgzOCA5OS42MzY1IDEwOS44MzhDMTA5LjM0NyAxMDkuODM4IDExNy4yNDcgMTE3LjczOCAxMTcuMjQ3IDEyNy40NDlDMTE3LjI0NyAxMzcuMTYgMTA5LjM0NyAxNDUuMDU4IDk5LjYzNjUgMTQ1LjA1OFpNMTYyLjk5OCAxNzcuMzQ2QzE1Ni4wMzUgMTc3LjM0NiAxNTAuMzcyIDE3MS42OCAxNTAuMzcyIDE2NC43MkMxNTAuMzcyIDE1Ny43NTkgMTU2LjAzNSAxNTIuMDk0IDE2Mi45OTggMTUyLjA5NEMxNjkuOTYxIDE1Mi4wOTQgMTc1LjYyNCAxNTcuNzU5IDE3NS42MjQgMTY0LjcyQzE3NS42MjQgMTcxLjY4IDE2OS45NjEgMTc3LjM0NiAxNjIuOTk4IDE3Ny4zNDZaIiBmaWxsPSJibGFjayIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzcwMl8xNDEiPgo8cmVjdCB3aWR0aD0iMTIzLjA0IiBoZWlnaHQ9IjIwMCIgZmlsbD0id2hpdGUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDY2IDI4KSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgoKICAgICAgICA8L2c+CiAgICAgICAgCiAgPC9zdmc+CiAg"/>
+<image x="74" y="555" width="36" height="36" href="data:image/svg+xml;base64,CiAgPHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiPgogICAgCiAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwgMCkiPgogICAgICAgICAgPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSJub25lIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+PHJlY3Qgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIGZpbGw9IiMyNDI5MzgiIHJ4PSI2MCIvPjxwYXRoIGZpbGw9InVybCgjcGFpbnQwX2xpbmVhcl8yXzQ3KSIgZD0iTTEyNy4yNzkgMjlDNzYuNTA2NiAyOSA3OS42NzcyIDUxLjAxOCA3OS42NzcyIDUxLjAxOEw3OS43MzM4IDczLjgyODRIMTI4LjE4NVY4MC42NzcySDYwLjQ4OTNDNjAuNDg5MyA4MC42NzcyIDI4IDc2Ljk5MjYgMjggMTI4LjIyMkMyOCAxNzkuNDUyIDU2LjM1NzMgMTc3LjYzNiA1Ni4zNTczIDE3Ny42MzZINzMuMjgxMlYxNTMuODYzQzczLjI4MTIgMTUzLjg2MyA3Mi4zNjkgMTI1LjUwNiAxMDEuMTg2IDEyNS41MDZIMTQ5LjI0QzE0OS4yNCAxMjUuNTA2IDE3Ni4yMzkgMTI1Ljk0MiAxNzYuMjM5IDk5LjQxMjNWNTUuNTQ2MUMxNzYuMjM5IDU1LjU0NjEgMTgwLjMzOCAyOSAxMjcuMjc5IDI5Wk0xMDAuNTYzIDQ0LjMzOUMxMDUuMzg0IDQ0LjMzOSAxMDkuMjggNDguMjM1MSAxMDkuMjggNTMuMDU1NkMxMDkuMjggNTcuODc2MSAxMDUuMzg0IDYxLjc3MjMgMTAwLjU2MyA2MS43NzIzQzk1Ljc0MjYgNjEuNzcyMyA5MS44NDY1IDU3Ljg3NjEgOTEuODQ2NSA1My4wNTU2QzkxLjg0NjUgNDguMjM1MSA5NS43NDI2IDQ0LjMzOSAxMDAuNTYzIDQ0LjMzOVoiLz48cGF0aCBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfMl80NykiIGQ9Ik0xMjguNzIxIDIyNy45NThDMTc5LjQ5MyAyMjcuOTU4IDE3Ni4zMjMgMjA1Ljk0MSAxNzYuMzIzIDIwNS45NDFMMTc2LjI2NiAxODMuMTNIMTI3LjgxNVYxNzYuMjgxSDE5NS41MTFDMTk1LjUxMSAxNzYuMjgxIDIyOCAxNzkuOTY2IDIyOCAxMjguNzM2QzIyOCA3Ny41MDYyIDE5OS42NDMgNzkuMzIzIDE5OS42NDMgNzkuMzIzSDE4Mi43MTlWMTAzLjA5NkMxODIuNzE5IDEwMy4wOTYgMTgzLjYzMSAxMzEuNDUzIDE1NC44MTQgMTMxLjQ1M0gxMDYuNzZDMTA2Ljc2IDEzMS40NTMgNzkuNzYwNyAxMzEuMDE2IDc5Ljc2MDcgMTU3LjU0NlYyMDEuNDEyQzc5Ljc2MDcgMjAxLjQxMiA3NS42NjE1IDIyNy45NTggMTI4LjcyMSAyMjcuOTU4Wk0xNTUuNDM3IDIxMi42MTlDMTUwLjYxNiAyMTIuNjE5IDE0Ni43MiAyMDguNzIzIDE0Ni43MiAyMDMuOTAzQzE0Ni43MiAxOTkuMDgyIDE1MC42MTYgMTk1LjE4NiAxNTUuNDM3IDE5NS4xODZDMTYwLjI1NyAxOTUuMTg2IDE2NC4xNTQgMTk5LjA4MiAxNjQuMTU0IDIwMy45MDNDMTY0LjE1NCAyMDguNzIzIDE2MC4yNTcgMjEyLjYxOSAxNTUuNDM3IDIxMi42MTlaIi8+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyXzJfNDciIHgxPSI0Ny4yMiIgeDI9IjE0Ni4zMzMiIHkxPSI0Ni44OTYiIHkyPSIxNDUuMDIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjMzg3RUI4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMzY2OTk0Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MV9saW5lYXJfMl80NyIgeDE9IjEwOC4wNTYiIHgyPSIyMTQuNDkyIiB5MT0iMTA5LjkwNSIgeTI9IjIxMC41MjIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZFMDUyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkZDMzMxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PC9zdmc+CiAgICAgICAgPC9nPgogICAgICAgIAogIDwvc3ZnPgogIA=="/>
+<image x="120" y="555" width="36" height="36" href="data:image/svg+xml;base64,CiAgPHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiPgogICAgCiAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwgMCkiPgogICAgICAgICAgPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSJub25lIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+PHJlY3Qgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIGZpbGw9IiMyMzk2RUQiIHJ4PSI2MCIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNDEuMTg3IDEyMi4xMjNIMTYxLjkwNFYxMDMuMzc5SDE0MS4xODdWMTIyLjEyM1pNMTE2LjUyNSAxMjIuMTIzSDEzNy4yNDFWMTAzLjM3OUgxMTYuNTI1VjEyMi4xMjNaTTkyLjM1NTQgMTIyLjEyM0gxMTMuMDcyVjEwMy4zNzlIOTIuMzU1NFYxMjIuMTIzWk02OC4xODU5IDEyMi4xMjNIODguNDA5M1YxMDMuMzc5SDY4LjE4NTlWMTIyLjEyM1pNNDMuNTIzMyAxMjIuMTIzSDY0LjIzOTlWMTAzLjM3OUg0My41MjMzVjEyMi4xMjNaTTY4LjE4NTkgOTkuNDMzM0g4OC40MDkzVjgwLjY4OTZINjguMTg1OVY5OS40MzMzWk05Mi4zNTU0IDk5LjQzMzNIMTEzLjA3MlY4MC42ODk2SDkyLjM1NTRWOTkuNDMzM1pNMTE2LjUyNSA5OS40MzMzSDEzNy4yNDFWODAuNjg5NkgxMTYuNTI1Vjk5LjQzMzNaTTExNi41MjUgNzYuNzQzNkgxMzcuMjQxVjU4SDExNi41MjVWNzYuNzQzNlpNMjI4IDExMy43MzhDMjI4IDExMy43MzggMjE5LjEyMSAxMDUuMzUyIDIwMC44NzEgMTA4LjMxMkMxOTguODk4IDk0LjAwNzUgMTgzLjYwNyA4NS42MjIyIDE4My42MDcgODUuNjIyMkMxODMuNjA3IDg1LjYyMjIgMTY5LjMwMyAxMDIuODg2IDE3OS42NjEgMTIyLjEyM0MxNzYuNzAyIDEyMy42MDMgMTcxLjc2OSAxMjUuNTc2IDE2NC4zNyAxMjUuNTc2SDI4LjcyNTdDMjYuMjU5NCAxMzQuOTQ4IDI2LjI1OTQgMTk3LjA5NyA5NC4zMjg0IDE5Ny4wOTdDMTQzLjE2IDE5Ny4wOTcgMTc5LjY2MSAxNzQuNDA4IDE5Ni45MjUgMTMyLjk3NEMyMjIuNTc0IDEzNC45NDggMjI4IDExMy43MzggMjI4IDExMy43MzhaIi8+PC9zdmc+CiAgICAgICAgPC9nPgogICAgICAgIAogIDwvc3ZnPgogIA=="/>
+<rect x="522" y="558" width="50" height="30" rx="8" fill="#21262d" stroke="#30363d"/>
+<text x="547" y="578" text-anchor="middle" font-size="14" font-weight="600" fill="#ffffff">Code</text>
+</svg>
