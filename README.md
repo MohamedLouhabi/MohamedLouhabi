@@ -1,22 +1,32 @@
 <p align="center">
-  <img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contributions" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&height=45&lines=%E2%9A%A1+Web+apps+with+Next.js+%26+Supabase;%F0%9F%A4%96+AI+features+on+top+of+LLMs;%F0%9F%93%8A+Data+pipelines+with+Kafka+%26+Airflow;%F0%9F%8C%90+3D+on+the+web+with+Three.js" alt="What I build" />
 </p>
 
-## 🌿 About Me
+<table>
+  <tr>
+    <td width="55%" valign="middle">
+      <img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contributions" />
+    </td>
+    <td width="45%" valign="top">
 
-```yaml
-role:      Full-stack developer
-location:  Morocco
-focus:     Next.js · Supabase · AI features · data pipelines
-building:  Job Tracker AI, one feature a day
-open_to:   full-stack, AI and data roles
-```
+<h3>🌿 About Me</h3>
 
-I like building things people can actually click on: web apps with real auth and a real database, with AI added where it helps. On the data side I've worked on a recommendation pipeline with Kafka, Spark and Airflow.
+💼 &nbsp;<b>Role</b> · Full-stack developer<br/>
+📍 &nbsp;<b>Based in</b> · Morocco<br/>
+🎯 &nbsp;<b>Focus</b> · Next.js, Supabase, AI, data pipelines<br/>
+🔨 &nbsp;<b>Building</b> · Job Tracker AI, one feature a day<br/>
+🤝 &nbsp;<b>Open to</b> · full-stack, AI and data roles
+
+<p><i>I like building things people can actually click on: web apps with real auth and a real database, with AI added where it helps.</i></p>
+
+<p>
+  <img src="https://img.shields.io/badge/Open%20to%20work-1f6feb?style=flat-square" alt="Open to work" />
+  <img src="https://img.shields.io/badge/Learning-every%20day-58a6ff?style=flat-square" alt="Learning every day" />
+</p>
+
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Tech Stack
 
@@ -43,7 +53,7 @@ I like building things people can actually click on: web apps with real auth and
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="metrics.svg" alt="GitHub metrics" />
+  <img src="stats.svg" alt="GitHub metrics" />
 </p>
 
 ## 🚀 Featured Projects
