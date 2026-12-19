@@ -20,7 +20,7 @@ jobs:
           user: MohamedLouhabi
           filename: github-metrics.svg
           template: classic
-          base: header, repositories
+          base: header, activity, repositories
           config_timezone: Africa/Casablanca
           config_display: large
           config_octicon: yes
@@ -34,12 +34,6 @@ jobs:
           plugin_lines_history_limit: 1
           plugin_lines_repositories_limit: 4
           plugin_lines_sections: base
-
-          # Achievements
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: B
-          plugin_achievements_limit: 8
 
           # Most used languages bar
           plugin_languages: yes
