@@ -49,7 +49,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
           USERNAME: MohamedLouhabi
+      - name: Build profile card
+        run: python scripts/hero.py
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "Update 3D contributions"
-          file_pattern: "profile-3d-contrib/*"
+          file_pattern: "profile-3d-contrib/* hero.svg"

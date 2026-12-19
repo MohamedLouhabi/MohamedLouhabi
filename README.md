@@ -3,22 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D contributions" />
-</p>
-
-## About Me
-
-<b>Role</b> · Full-stack developer<br/>
-<b>Based in</b> · Morocco<br/>
-<b>Focus</b> · Next.js, Supabase, AI, data pipelines<br/>
-<b>Building</b> · Job Tracker AI, one feature a day<br/>
-<b>Open to</b> · full-stack, AI and data roles
-
-<p><i>I like building things people can actually click on: web apps with real auth and a real database, with AI added where it helps.</i></p>
-
-<p>
-  <img src="https://img.shields.io/badge/Open%20to%20work-1f6feb?style=flat-square" alt="Open to work" />
-  <img src="https://img.shields.io/badge/Learning-every%20day-58a6ff?style=flat-square" alt="Learning every day" />
+  <img src="hero.svg" width="100%" alt="Full-stack, AI and data developer" />
 </p>
 
 ## Tech Stack
