@@ -1,15 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f5132,100:10b981&height=220&section=header&text=Mohamed%20Louhabi&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20%C2%B7%20AI%20%C2%B7%20Data&descSize=22&descAlignY=60&animation=fadeIn" width="100%" alt="Mohamed Louhabi" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=10B981&center=true&vCenter=true&width=720&height=50&lines=Web+apps+with+Next.js+and+Supabase;AI+features+on+top+of+LLMs;Data+pipelines+with+Kafka+and+Airflow;3D+on+the+web+with+Three.js" alt="What I build" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&height=45&lines=%E2%9A%A1+Web+apps+with+Next.js+%26+Supabase;%F0%9F%A4%96+AI+features+on+top+of+LLMs;%F0%9F%93%8A+Data+pipelines+with+Kafka+%26+Airflow;%F0%9F%8C%90+3D+on+the+web+with+Three.js" alt="What I build" />
 </p>
 
 ## 🌿 About Me
 
 ```yaml
-name:      Mohamed Louhabi
 role:      Full-stack developer
 location:  Morocco
 focus:     Next.js · Supabase · AI features · data pipelines
@@ -21,24 +16,24 @@ I like building things people can actually click on: web apps with real auth and
 
 ## 🛠️ Tech Stack
 
-<h3 align="center">Languages</h3>
+<h4 align="center">Languages</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,php,java,html,css&theme=dark" height="60" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,php,java,html,css&theme=dark" height="48" alt="Languages" />
 </p>
 
-<h3 align="center">Frameworks & Libraries</h3>
+<h4 align="center">Frameworks & Libraries</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind,threejs&theme=dark" height="60" alt="Frameworks" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,tailwind,threejs&theme=dark" height="48" alt="Frameworks" />
 </p>
 
-<h3 align="center">Data, Cloud & DevOps</h3>
+<h4 align="center">Data, Cloud & DevOps</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,kafka,docker,azure,jenkins&theme=dark" height="60" alt="Data, cloud and DevOps" />
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,kafka,docker,azure,jenkins&theme=dark" height="48" alt="Data, cloud and DevOps" />
 </p>
 
-<h3 align="center">Tools</h3>
+<h4 align="center">Tools</h4>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" height="60" alt="Tools" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark" height="48" alt="Tools" />
 </p>
 
 ## 📊 GitHub Analytics
@@ -48,7 +43,7 @@ I like building things people can actually click on: web apps with real auth and
 </p>
 
 <p align="center">
-  <img src="metrics.svg" width="100%" alt="GitHub metrics" />
+  <img src="metrics.svg" alt="GitHub metrics" />
 </p>
 
 ## 🚀 Featured Projects
@@ -56,13 +51,13 @@ I like building things people can actually click on: web apps with real auth and
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛍️ Solstice</h3>
+      <h4>🛍️ Solstice</h4>
       <p><b>AI e-commerce store.</b> An AI shopping assistant that searches products and answers questions, plus an admin panel for products, orders and assistant logs.</p>
       <p><code>Next.js</code> <code>Supabase</code> <code>Groq</code> <code>Zod</code></p>
       <a href="https://ecom-ia-ashy.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/MohamedLouhabi/Ecom_IA"><b>Code</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>📋 Trackly</h3>
+      <h4>📋 Trackly</h4>
       <p><b>Project tracking SaaS.</b> Multi-tenant app where teams manage projects on a kanban board and read weekly analytics computed in the database.</p>
       <p><code>Next.js</code> <code>Supabase RLS</code> <code>Recharts</code></p>
       <a href="https://trackly-gules.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/MohamedLouhabi/trackly"><b>Code</b></a>
@@ -70,13 +65,13 @@ I like building things people can actually click on: web apps with real auth and
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📈 Reco pipeline</h3>
+      <h4>📈 Reco pipeline</h4>
       <p><b>Product recommendations.</b> Events go through Kafka into a data lake, Spark trains ALS and FP-Growth models, Airflow runs it all. I built the Kafka ingestion and the Airflow + Streamlit part.</p>
       <p><code>Kafka</code> <code>Spark</code> <code>Airflow</code> <code>Docker</code></p>
       <a href="https://github.com/MohamedLouhabi/il08-reco-ecommerce"><b>Code</b></a>
     </td>
     <td width="50%" valign="top">
-      <h3>🧭 3D portfolio</h3>
+      <h4>🧭 3D portfolio</h4>
       <p><b>Scroll-driven 3D site.</b> The camera follows a path around an animated character who walks, talks and points at the work as you scroll.</p>
       <p><code>Three.js</code> <code>WebGL</code> <code>3D animation</code></p>
       <a href="https://mohamedlouhabi.github.io/portfolio/"><b>Live demo</b></a> · <a href="https://github.com/MohamedLouhabi/portfolio"><b>Code</b></a>
@@ -87,11 +82,11 @@ I like building things people can actually click on: web apps with real auth and
 ## 📫 Contact
 
 <p align="center">
-  <a href="mailto:mohamedlouhabi12345678@gmail.com"><img src="https://img.shields.io/badge/Email-mohamedlouhabi12345678%40gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=white" height="36" alt="Email" /></a>
-  <a href="https://mohamedlouhabi.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=10b981" height="36" alt="Portfolio" /></a>
+  <a href="mailto:mohamedlouhabi12345678@gmail.com"><img src="https://img.shields.io/badge/Email-mohamedlouhabi12345678%40gmail.com-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" height="36" alt="Email" /></a>
+  <a href="https://mohamedlouhabi.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" height="36" alt="Portfolio" /></a>
   <a href="https://github.com/MohamedLouhabi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="36" alt="GitHub" /></a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:0f5132,100:0d1117&height=120&section=footer" width="100%" alt="" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer" width="100%" alt="" />
 </p>
