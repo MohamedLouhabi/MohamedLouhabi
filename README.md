@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contributions" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=600&height=45&lines=%E2%9A%A1+Web+apps+with+Next.js+%26+Supabase;%F0%9F%A4%96+AI+features+on+top+of+LLMs;%F0%9F%93%8A+Data+pipelines+with+Kafka+%26+Airflow;%F0%9F%8C%90+3D+on+the+web+with+Three.js" alt="What I build" />
 </p>
 
@@ -37,10 +41,6 @@ I like building things people can actually click on: web apps with real auth and
 </p>
 
 ## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contributions" />
-</p>
 
 <p align="center">
   <img src="metrics.svg" alt="GitHub metrics" />

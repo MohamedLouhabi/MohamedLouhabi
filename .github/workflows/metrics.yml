@@ -20,7 +20,7 @@ jobs:
           user: MohamedLouhabi
           filename: metrics.svg
           template: classic
-          base: header, activity, repositories
+          base: activity, repositories
           config_timezone: Africa/Casablanca
           config_display: regular
           config_octicon: yes
