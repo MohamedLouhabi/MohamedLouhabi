@@ -5,7 +5,7 @@
 <table>
   <tr>
     <td width="55%" valign="middle">
-      <img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D contributions" />
+      <img src="profile-3d-contrib/profile-gitblock.svg" width="100%" alt="3D contributions" />
     </td>
     <td width="45%" valign="top">
 
