@@ -23,9 +23,8 @@
   <img src="https://img.shields.io/badge/Open%20to%20work-1f6feb?style=flat-square" alt="Open to work" />
   <img src="https://img.shields.io/badge/Learning-every%20day-58a6ff?style=flat-square" alt="Learning every day" />
 </p>
-
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
 ## 🛠️ Tech Stack
