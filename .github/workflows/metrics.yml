@@ -22,12 +22,8 @@ jobs:
           template: classic
           base: header, activity, repositories
           config_timezone: Africa/Casablanca
-          config_display: large
+          config_display: regular
           config_octicon: yes
-
-          # 3D contributions calendar + streak
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
 
           # Lines of code added / removed
           plugin_lines: yes
@@ -39,3 +35,19 @@ jobs:
           plugin_languages: yes
           plugin_languages_ignored: html, css, scss, batchfile, procfile, smarty
           plugin_languages_limit: 8
+
+  profile-3d:
+    needs: github-metrics
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          USERNAME: MohamedLouhabi
+      - uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: "Update 3D contributions"
+          file_pattern: "profile-3d-contrib/*"
