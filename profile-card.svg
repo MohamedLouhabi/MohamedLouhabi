@@ -273,28 +273,24 @@
 <polygon points="678.0,742.9 694.7,747.9 694.7,725.9 678.0,720.9" fill="#334db7" />
 <polygon points="694.7,747.9 704.8,739.5 704.8,717.5 694.7,725.9" fill="#273b8d" />
 <polygon points="678.0,720.9 694.7,725.9 704.8,717.5 688.1,712.5" fill="#4263eb" />
-<polygon points="700.0,749.5 716.7,754.5 716.7,714.9 700.0,709.9" fill="#334db7" />
-<polygon points="716.7,754.5 726.8,746.1 726.8,706.5 716.7,714.9" fill="#273b8d" />
-<polygon points="700.0,709.9 716.7,714.9 726.8,706.5 710.1,701.5" fill="#4263eb" />
-<text transform="matrix(0.958 0.287 -0.768 0.640 728.8 756.2)" text-anchor="start" font-size="12.1" font-weight="400" fill="#c9d1d9">Sun</text>
-<text transform="matrix(0.958 0.287 -0.768 0.640 742.0 745.2)" text-anchor="start" font-size="12.1" font-weight="400" fill="#c9d1d9">Mon</text>
-<text transform="matrix(0.958 0.287 -0.768 0.640 755.2 734.2)" text-anchor="start" font-size="12.1" font-weight="400" fill="#c9d1d9">Tue</text>
-<text transform="matrix(0.958 0.287 -0.768 0.640 768.4 723.2)" text-anchor="start" font-size="12.1" font-weight="400" fill="#c9d1d9">Wed</text>
-<text transform="matrix(0.958 0.287 -0.768 0.640 781.6 712.2)" text-anchor="start" font-size="12.1" font-weight="400" fill="#c9d1d9">Thu</text>
-<text transform="matrix(0.958 0.287 -0.768 0.640 794.8 701.2)" text-anchor="start" font-size="12.1" font-weight="400" fill="#c9d1d9">Fri</text>
-<text transform="matrix(0.958 0.287 -0.768 0.640 808.0 690.2)" text-anchor="start" font-size="12.1" font-weight="400" fill="#c9d1d9">Sat</text>
+<polygon points="700.0,749.5 716.7,754.5 716.7,710.5 700.0,705.5" fill="#334db7" />
+<polygon points="716.7,754.5 726.8,746.1 726.8,702.1 716.7,710.5" fill="#273b8d" />
+<polygon points="700.0,705.5 716.7,710.5 726.8,702.1 710.1,697.1" fill="#4263eb" />
+<text transform="matrix(0.958 0.287 -0.768 0.640 737.4 749.0)" text-anchor="start" font-size="18.7" font-weight="600" fill="#c9d1d9">Mon</text>
+<text transform="matrix(0.958 0.287 -0.768 0.640 763.8 727.0)" text-anchor="start" font-size="18.7" font-weight="600" fill="#c9d1d9">Wed</text>
+<text transform="matrix(0.958 0.287 -0.768 0.640 790.2 705.0)" text-anchor="start" font-size="18.7" font-weight="600" fill="#c9d1d9">Fri</text>
 <line x1="165.8" y1="593.2" x2="155.9" y2="601.5" stroke="#8b949e" stroke-width="1.2"/>
-<text transform="matrix(0.958 0.287 -0.768 0.640 149.1 612.2)" text-anchor="start" font-size="16.5" font-weight="600" fill="#f0f6fc">Jul</text>
+<text transform="matrix(0.958 0.287 -0.768 0.640 145.8 614.9)" text-anchor="start" font-size="22.0" font-weight="700" fill="#f0f6fc">Jul</text>
 <line x1="253.8" y1="619.6" x2="243.9" y2="627.9" stroke="#8b949e" stroke-width="1.2"/>
-<text transform="matrix(0.958 0.287 -0.768 0.640 237.1 638.6)" text-anchor="start" font-size="16.5" font-weight="600" fill="#f0f6fc">Aug</text>
+<text transform="matrix(0.958 0.287 -0.768 0.640 233.8 641.3)" text-anchor="start" font-size="22.0" font-weight="700" fill="#f0f6fc">Aug</text>
 <line x1="363.8" y1="652.6" x2="353.9" y2="660.9" stroke="#8b949e" stroke-width="1.2"/>
-<text transform="matrix(0.958 0.287 -0.768 0.640 347.1 671.6)" text-anchor="start" font-size="16.5" font-weight="600" fill="#f0f6fc">Sep</text>
+<text transform="matrix(0.958 0.287 -0.768 0.640 343.8 674.3)" text-anchor="start" font-size="22.0" font-weight="700" fill="#f0f6fc">Sep</text>
 <line x1="451.8" y1="679.0" x2="441.9" y2="687.3" stroke="#8b949e" stroke-width="1.2"/>
-<text transform="matrix(0.958 0.287 -0.768 0.640 435.1 698.0)" text-anchor="start" font-size="16.5" font-weight="600" fill="#f0f6fc">Oct</text>
+<text transform="matrix(0.958 0.287 -0.768 0.640 431.8 700.7)" text-anchor="start" font-size="22.0" font-weight="700" fill="#f0f6fc">Oct</text>
 <line x1="539.8" y1="705.4" x2="529.9" y2="713.7" stroke="#8b949e" stroke-width="1.2"/>
-<text transform="matrix(0.958 0.287 -0.768 0.640 523.1 724.4)" text-anchor="start" font-size="16.5" font-weight="600" fill="#f0f6fc">Nov</text>
+<text transform="matrix(0.958 0.287 -0.768 0.640 519.8 727.1)" text-anchor="start" font-size="22.0" font-weight="700" fill="#f0f6fc">Nov</text>
 <line x1="649.8" y1="738.4" x2="639.9" y2="746.7" stroke="#8b949e" stroke-width="1.2"/>
-<text transform="matrix(0.958 0.287 -0.768 0.640 633.1 757.4)" text-anchor="start" font-size="16.5" font-weight="600" fill="#f0f6fc">Dec</text>
+<text transform="matrix(0.958 0.287 -0.768 0.640 629.8 760.1)" text-anchor="start" font-size="22.0" font-weight="700" fill="#f0f6fc">Dec</text>
 <rect x="40" y="816" width="16" height="16" rx="4" fill="#4263eb"/>
 <image x="64" y="812" width="24" height="24" href="data:image/svg+xml;base64,CiAgPHN2ZyB3aWR0aD0iNDgiIGhlaWdodD0iNDgiIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2ZXJzaW9uPSIxLjEiPgogICAgCiAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwgMCkiPgogICAgICAgICAgPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNTYiIGhlaWdodD0iMjU2IiBmaWxsPSJub25lIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+PHJlY3Qgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyNTYiIGZpbGw9IiMyNDI5MzgiIHJ4PSI2MCIvPjxwYXRoIGZpbGw9InVybCgjcGFpbnQwX2xpbmVhcl8yXzQ3KSIgZD0iTTEyNy4yNzkgMjlDNzYuNTA2NiAyOSA3OS42NzcyIDUxLjAxOCA3OS42NzcyIDUxLjAxOEw3OS43MzM4IDczLjgyODRIMTI4LjE4NVY4MC42NzcySDYwLjQ4OTNDNjAuNDg5MyA4MC42NzcyIDI4IDc2Ljk5MjYgMjggMTI4LjIyMkMyOCAxNzkuNDUyIDU2LjM1NzMgMTc3LjYzNiA1Ni4zNTczIDE3Ny42MzZINzMuMjgxMlYxNTMuODYzQzczLjI4MTIgMTUzLjg2MyA3Mi4zNjkgMTI1LjUwNiAxMDEuMTg2IDEyNS41MDZIMTQ5LjI0QzE0OS4yNCAxMjUuNTA2IDE3Ni4yMzkgMTI1Ljk0MiAxNzYuMjM5IDk5LjQxMjNWNTUuNTQ2MUMxNzYuMjM5IDU1LjU0NjEgMTgwLjMzOCAyOSAxMjcuMjc5IDI5Wk0xMDAuNTYzIDQ0LjMzOUMxMDUuMzg0IDQ0LjMzOSAxMDkuMjggNDguMjM1MSAxMDkuMjggNTMuMDU1NkMxMDkuMjggNTcuODc2MSAxMDUuMzg0IDYxLjc3MjMgMTAwLjU2MyA2MS43NzIzQzk1Ljc0MjYgNjEuNzcyMyA5MS44NDY1IDU3Ljg3NjEgOTEuODQ2NSA1My4wNTU2QzkxLjg0NjUgNDguMjM1MSA5NS43NDI2IDQ0LjMzOSAxMDAuNTYzIDQ0LjMzOVoiLz48cGF0aCBmaWxsPSJ1cmwoI3BhaW50MV9saW5lYXJfMl80NykiIGQ9Ik0xMjguNzIxIDIyNy45NThDMTc5LjQ5MyAyMjcuOTU4IDE3Ni4zMjMgMjA1Ljk0MSAxNzYuMzIzIDIwNS45NDFMMTc2LjI2NiAxODMuMTNIMTI3LjgxNVYxNzYuMjgxSDE5NS41MTFDMTk1LjUxMSAxNzYuMjgxIDIyOCAxNzkuOTY2IDIyOCAxMjguNzM2QzIyOCA3Ny41MDYyIDE5OS42NDMgNzkuMzIzIDE5OS42NDMgNzkuMzIzSDE4Mi43MTlWMTAzLjA5NkMxODIuNzE5IDEwMy4wOTYgMTgzLjYzMSAxMzEuNDUzIDE1NC44MTQgMTMxLjQ1M0gxMDYuNzZDMTA2Ljc2IDEzMS40NTMgNzkuNzYwNyAxMzEuMDE2IDc5Ljc2MDcgMTU3LjU0NlYyMDEuNDEyQzc5Ljc2MDcgMjAxLjQxMiA3NS42NjE1IDIyNy45NTggMTI4LjcyMSAyMjcuOTU4Wk0xNTUuNDM3IDIxMi42MTlDMTUwLjYxNiAyMTIuNjE5IDE0Ni43MiAyMDguNzIzIDE0Ni43MiAyMDMuOTAzQzE0Ni43MiAxOTkuMDgyIDE1MC42MTYgMTk1LjE4NiAxNTUuNDM3IDE5NS4xODZDMTYwLjI1NyAxOTUuMTg2IDE2NC4xNTQgMTk5LjA4MiAxNjQuMTU0IDIwMy45MDNDMTY0LjE1NCAyMDguNzIzIDE2MC4yNTcgMjEyLjYxOSAxNTUuNDM3IDIxMi42MTlaIi8+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyXzJfNDciIHgxPSI0Ny4yMiIgeDI9IjE0Ni4zMzMiIHkxPSI0Ni44OTYiIHkyPSIxNDUuMDIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjMzg3RUI4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMzY2OTk0Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InBhaW50MV9saW5lYXJfMl80NyIgeDE9IjEwOC4wNTYiIHgyPSIyMTQuNDkyIiB5MT0iMTA5LjkwNSIgeTI9IjIxMC41MjIiIGdyYWRpZW50VW5pdHM9InVzZXJTcGFjZU9uVXNlIj48c3RvcCBzdG9wLWNvbG9yPSIjRkZFMDUyIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjRkZDMzMxIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PC9zdmc+CiAgICAgICAgPC9nPgogICAgICAgIAogIDwvc3ZnPgogIA=="/>
 <text x="93" y="830" font-size="17" fill="#c9d1d9">Python</text>
@@ -315,7 +311,7 @@
 <text x="298" y="922" font-size="20" font-weight="700" fill="#f0f6fc">0</text>
 <text x="298" y="946" font-size="15" fill="#8b949e">Forks</text>
 <line x1="500" y1="898" x2="500" y2="950" stroke="#30363d"/>
-<text x="528" y="922" font-size="20" font-weight="700" fill="#f0f6fc">119</text>
+<text x="528" y="922" font-size="20" font-weight="700" fill="#f0f6fc">120</text>
 <text x="528" y="946" font-size="15" fill="#8b949e">Contributions this year</text>
 <line x1="730" y1="898" x2="730" y2="950" stroke="#30363d"/>
 <text x="758" y="922" font-size="20" font-weight="700" fill="#f0f6fc">Dec 20, 2026</text>

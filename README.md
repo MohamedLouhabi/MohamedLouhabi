@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="profile-card.svg" width="100%" alt="Full-stack, AI and data developer" />
+  <img src="profile-card.svg?v=21" width="100%" alt="Full-stack, AI and data developer" />
 </p>
 
 ## Tech Stack

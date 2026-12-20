@@ -129,8 +129,10 @@ def board(weeks, colors, ox, oy, c):
     labels = []
     # weekday names past the newest week (GitHub weeks start on Sunday)
     for d, name in enumerate(DAY_NAMES):
-        x, y = p(n + 0.35, d + 0.25)
-        labels.append(flat(x, y, name, "start", round(c * 0.55, 1), "#c9d1d9"))
+        if d % 2 == 0:
+            continue  # Mon, Wed, Fri only, like GitHub, so the text can be big
+        x, y = p(n + 0.35, d - 0.1)
+        labels.append(flat(x, y, name, "start", round(c * 0.85, 1), "#c9d1d9", "600"))
 
     # months: darker line where a month starts, name on the back edge
     last_label = -9
@@ -149,9 +151,9 @@ def board(weeks, colors, ox, oy, c):
             t0, t1 = p(w, -0.15), p(w, -0.9)
             labels.append(f'<line x1="{t0[0]:.1f}" y1="{t0[1]:.1f}" x2="{t1[0]:.1f}" '
                           f'y2="{t1[1]:.1f}" stroke="#8b949e" stroke-width="1.2"/>')
-            x, y = p(w + 0.2, -1.75)
+            x, y = p(w + 0.2, -2.0)
             name = MONTH_NAMES[int(month[5:7]) - 1]
-            labels.append(flat(x, y, name, "start", round(c * 0.75, 1), "#f0f6fc", "600"))
+            labels.append(flat(x, y, name, "start", round(c * 1.0, 1), "#f0f6fc", "700"))
             last_label = w
         prev = month
     # cubes, back to front
