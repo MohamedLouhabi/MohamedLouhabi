@@ -33,6 +33,9 @@ LANG_GROUPS = [
     ("HTML / CSS", ["html"], "#e03131", {"HTML", "CSS", "SCSS"}),
 ]
 OTHER = ("Other", "#2ea043")
+DAY_NAMES = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
+MONTH_NAMES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+               "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 FONT = "'Segoe UI', -apple-system, Helvetica, Arial, sans-serif"
 
 QUERY = """
@@ -112,6 +115,34 @@ def board(weeks, colors, ox, oy, c):
         for d in range(7):
             parts.append(poly([p(w, d), p(w + 1, d), p(w + 1, d + 1), p(w, d + 1)],
                               "#e6eaef", 'stroke="#c4ccd4" stroke-width="0.4"'))
+
+    # text lying flat on the board: x along the weeks, glyphs up along the days
+    def flat(x, y, text, anchor, size=9.5, color="#8b949e", weight="400"):
+        return (f'<text transform="matrix(0.894 0.447 -0.894 0.447 {x:.1f} {y:.1f})" '
+                f'text-anchor="{anchor}" font-size="{size}" font-weight="{weight}" '
+                f'fill="{color}">{text}</text>')
+
+    labels = []
+    # weekday names past the newest week (GitHub weeks start on Sunday)
+    for d, name in enumerate(DAY_NAMES):
+        x, y = p(n + 0.35, d + 0.25)
+        labels.append(flat(x, y, name, "start", 10.5, "#c9d1d9"))
+
+    # months: darker line where a month starts, name on the back edge
+    last_label = -9
+    prev = None
+    for w, week in enumerate(weeks):
+        month = week["contributionDays"][0]["date"][:7]
+        if prev and month != prev:
+            parts.append(f'<line x1="{p(w, 0)[0]:.1f}" y1="{p(w, 0)[1]:.1f}" '
+                         f'x2="{p(w, 7)[0]:.1f}" y2="{p(w, 7)[1]:.1f}" '
+                         f'stroke="#6e7781" stroke-width="1.3"/>')
+        if month != prev and w - last_label >= 3:
+            x, y = p(w + 0.15, 7.35)
+            name = MONTH_NAMES[int(month[5:7]) - 1]
+            labels.append(flat(x, y, name, "start", 12, "#f0f6fc", "600"))
+            last_label = w
+        prev = month
     # cubes, back to front
     for w, week in enumerate(weeks):
         days = week["contributionDays"]
@@ -130,6 +161,7 @@ def board(weeks, colors, ox, oy, c):
             parts.append(poly([P0, P1, up(P1), up(P0)], shade(color, 0.78)))
             parts.append(poly([P1, P2, up(P2), up(P1)], shade(color, 0.6)))
             parts.append(poly([up(P0), up(P1), up(P2), up(P3)], color))
+    parts.extend(labels)
     return "\n".join(parts)
 
 
@@ -208,9 +240,9 @@ def build(data):
     # 3D board panel
     out.append('<rect x="470" y="238" width="490" height="262" rx="12" fill="url(#panel)" stroke="#30363d"/>')
     n = len(weeks)
-    c = 440 / (n + 7)
+    c = 405 / (n + 7)
     out.append(board(weeks, day_colors(data["contributionsCollection"]),
-                     490, 238 + 262 / 2 - (n - 7) * c / 4 + 6, c))
+                     498, 238 + 262 / 2 - (n - 7) * c / 4 + 6, c))
 
     # legend: which colour is which language
     x = 482
