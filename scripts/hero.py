@@ -98,7 +98,7 @@ def board(weeks, colors, ox, oy, c):
     """Isometric board: weeks run down-right, weekdays up-right."""
     # flatter than true isometric so the long board fits the card width
     W = (c, c * 0.3)
-    D = (c * 0.6, -c * 0.5)
+    D = (c * 0.6, -c * 0.65)  # deep enough for one readable row per weekday
 
     def p(w, d, h=0.0):
         return (ox + w * W[0] + d * D[0], oy + w * W[1] + d * D[1] - h)
@@ -129,10 +129,8 @@ def board(weeks, colors, ox, oy, c):
     labels = []
     # weekday names past the newest week (GitHub weeks start on Sunday)
     for d, name in enumerate(DAY_NAMES):
-        if d % 2 == 0:
-            continue  # Mon, Wed, Fri only, like GitHub, so the text can be big
-        x, y = p(n + 0.35, d - 0.1)
-        labels.append(flat(x, y, name, "start", round(c * 0.85, 1), "#c9d1d9", "600"))
+        x, y = p(n + 0.35, d + 0.12)
+        labels.append(flat(x, y, name, "start", round(c * 0.7, 1), "#c9d1d9", "600"))
 
     # months: darker line where a month starts, name on the back edge
     last_label = -9
@@ -215,7 +213,7 @@ def build(data):
     forks = sum(r["forkCount"] for r in repos["nodes"])
     cal = data["contributionsCollection"]["contributionCalendar"]
     weeks = cal["weeks"][-26:]  # last six months, bigger blocks
-    width, height = 1000, 970
+    width, height = 1000, 1005
 
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
            f'viewBox="0 0 {width} {height}" font-family="{FONT}">',
@@ -251,32 +249,32 @@ def build(data):
         out.append(f'<text x="574" y="{y+6}" font-size="17" fill="#e6edf3">{escape(item)}</text>')
 
     # 3D board panel, full width so days and months stay readable
-    px, py, pw, ph = 40, 380, width - 80, 410
+    px, py, pw, ph = 40, 380, width - 80, 445
     out.append(f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="12" fill="url(#panel)" stroke="#30363d"/>')
     out.append(f'<text x="{px+22}" y="{py+34}" font-size="19" font-weight="700" fill="#f0f6fc">Contributions</text>')
     out.append(f'<text x="{px+22}" y="{py+58}" font-size="14" fill="#8b949e">Last 6 months, one block per day, coloured by language</text>')
     n = len(weeks)
     c = 22
     ox = px + (pw - (n * 1.0 + 7 * 0.6 + 2) * c) / 2
-    oy = py + 84 + (7 * 0.5 + 2.0) * c
+    oy = py + 84 + (7 * 0.65 + 2.0) * c
     out.append(board(weeks, day_colors(data["contributionsCollection"]), ox, oy, c))
 
     # legend: which colour is which language
     x = 40
     for label, icons, color, _ in LANG_GROUPS + [(OTHER[0], [], OTHER[1], None)]:
-        out.append(f'<rect x="{x}" y="816" width="16" height="16" rx="4" fill="{color}"/>')
+        out.append(f'<rect x="{x}" y="851" width="16" height="16" rx="4" fill="{color}"/>')
         x += 24
         for name in icons:
             icon = ROOT / "assets" / "icons" / f"{name}.svg"
-            out.append(f'<image x="{x}" y="812" width="24" height="24" '
+            out.append(f'<image x="{x}" y="847" width="24" height="24" '
                        f'href="{data_uri(icon, "image/svg+xml")}"/>')
             x += 29
-        out.append(f'<text x="{x}" y="830" font-size="17" fill="#c9d1d9">{label}</text>')
+        out.append(f'<text x="{x}" y="865" font-size="17" fill="#c9d1d9">{label}</text>')
         x += len(label) * 9 + 34
 
     # stats
-    out.append('<text x="40" y="880" font-size="21" font-weight="700" fill="#f0f6fc">GitHub Stats</text>')
-    out.append(f'<line x1="186" y1="873" x2="{width-40}" y2="873" stroke="#21262d"/>')
+    out.append('<text x="40" y="915" font-size="21" font-weight="700" fill="#f0f6fc">GitHub Stats</text>')
+    out.append(f'<line x1="186" y1="908" x2="{width-40}" y2="908" stroke="#21262d"/>')
     stats = [
         (str(stars), "Stars"),
         (str(forks), "Forks"),
@@ -287,9 +285,9 @@ def build(data):
     for i, (value, label) in enumerate(stats):
         cx = 40 + i * col
         if i:
-            out.append(f'<line x1="{cx:.0f}" y1="898" x2="{cx:.0f}" y2="950" stroke="#30363d"/>')
-        out.append(f'<text x="{cx+28:.0f}" y="922" font-size="20" font-weight="700" fill="#f0f6fc">{escape(value)}</text>')
-        out.append(f'<text x="{cx+28:.0f}" y="946" font-size="15" fill="#8b949e">{escape(label)}</text>')
+            out.append(f'<line x1="{cx:.0f}" y1="933" x2="{cx:.0f}" y2="985" stroke="#30363d"/>')
+        out.append(f'<text x="{cx+28:.0f}" y="957" font-size="20" font-weight="700" fill="#f0f6fc">{escape(value)}</text>')
+        out.append(f'<text x="{cx+28:.0f}" y="981" font-size="15" fill="#8b949e">{escape(label)}</text>')
 
     out.append("</svg>")
     return "\n".join(out)
