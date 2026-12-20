@@ -25,12 +25,14 @@ CHECKS = [
     "AI features on top of LLMs",
     "Data pipelines with Kafka and Airflow",
 ]
-LEVEL_COLORS = {
-    "FIRST_QUARTILE": "#2ea043",
-    "SECOND_QUARTILE": "#4263eb",
-    "THIRD_QUARTILE": "#e03131",
-    "FOURTH_QUARTILE": "#f2b705",
-}
+# Each cube takes the colour of the language most committed that day.
+LANG_GROUPS = [
+    # (label, icons, colour, languages)
+    ("Python", ["python"], "#4263eb", {"Python", "Jupyter Notebook"}),
+    ("TS / JS", ["ts", "js"], "#f2b705", {"TypeScript", "JavaScript"}),
+    ("HTML / CSS", ["html"], "#e03131", {"HTML", "CSS", "SCSS"}),
+]
+OTHER = ("Other", "#2ea043")
 FONT = "'Segoe UI', -apple-system, Helvetica, Arial, sans-serif"
 
 QUERY = """
@@ -43,7 +45,11 @@ query($login: String!) {
     contributionsCollection {
       contributionCalendar {
         totalContributions
-        weeks { contributionDays { contributionCount contributionLevel } }
+        weeks { contributionDays { date contributionCount contributionLevel } }
+      }
+      commitContributionsByRepository(maxRepositories: 100) {
+        repository { primaryLanguage { name } }
+        contributions(first: 100) { nodes { occurredAt commitCount } }
       }
     }
   }
@@ -59,6 +65,22 @@ def fetch():
     return json.loads(out)["data"]["user"]
 
 
+def day_colors(collection):
+    """date -> colour of the language with the most commits that day."""
+    per_day = {}
+    for item in collection["commitContributionsByRepository"]:
+        lang = (item["repository"]["primaryLanguage"] or {}).get("name")
+        for node in item["contributions"]["nodes"]:
+            day = node["occurredAt"][:10]
+            counts = per_day.setdefault(day, {})
+            counts[lang] = counts.get(lang, 0) + node["commitCount"]
+    colors = {}
+    for day, counts in per_day.items():
+        top = max(counts, key=counts.get)
+        colors[day] = next((g[2] for g in LANG_GROUPS if top in g[3]), OTHER[1])
+    return colors
+
+
 def shade(hex_color, factor):
     r, g, b = (int(hex_color[i:i + 2], 16) for i in (1, 3, 5))
     return "#%02x%02x%02x" % tuple(max(0, min(255, int(c * factor))) for c in (r, g, b))
@@ -69,7 +91,7 @@ def poly(points, fill, extra=""):
     return f'<polygon points="{pts}" fill="{fill}" {extra}/>'
 
 
-def board(weeks, ox, oy, c):
+def board(weeks, colors, ox, oy, c):
     """Isometric board: weeks run down-right, weekdays up-right."""
     W = (c, c / 2)
     D = (c, -c / 2)
@@ -97,9 +119,9 @@ def board(weeks, ox, oy, c):
             if d >= len(days):
                 continue
             day = days[d]
-            color = LEVEL_COLORS.get(day["contributionLevel"])
-            if not color:
+            if not day["contributionCount"]:
                 continue
+            color = colors.get(day["date"], OTHER[1])
             h = c * min(0.7 + day["contributionCount"] * 0.25, 2.6)
             m = 0.12  # small gap so blocks read as separate pieces
             P0, P1 = p(w + m, d + m), p(w + 1 - m, d + m)
@@ -187,7 +209,21 @@ def build(data):
     out.append('<rect x="470" y="238" width="490" height="262" rx="12" fill="url(#panel)" stroke="#30363d"/>')
     n = len(weeks)
     c = 440 / (n + 7)
-    out.append(board(weeks, 490, 238 + 262 / 2 - (n - 7) * c / 4 + 6, c))
+    out.append(board(weeks, day_colors(data["contributionsCollection"]),
+                     490, 238 + 262 / 2 - (n - 7) * c / 4 + 6, c))
+
+    # legend: which colour is which language
+    x = 482
+    for label, icons, color, _ in LANG_GROUPS + [(OTHER[0], [], OTHER[1], None)]:
+        out.append(f'<rect x="{x}" y="511" width="13" height="13" rx="3" fill="{color}"/>')
+        x += 20
+        for name in icons:
+            icon = ROOT / "assets" / "icons" / f"{name}.svg"
+            out.append(f'<image x="{x}" y="508" width="19" height="19" '
+                       f'href="{data_uri(icon, "image/svg+xml")}"/>')
+            x += 23
+        out.append(f'<text x="{x}" y="523" font-size="14" fill="#c9d1d9">{label}</text>')
+        x += len(label) * 7.6 + 22
 
     # stats
     out.append('<text x="40" y="548" font-size="21" font-weight="700" fill="#f0f6fc">GitHub Stats</text>')
