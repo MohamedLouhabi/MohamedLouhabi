@@ -141,8 +141,15 @@ def board(weeks, colors, ox, oy, c):
             parts.append(f'<line x1="{p(w, 0)[0]:.1f}" y1="{p(w, 0)[1]:.1f}" '
                          f'x2="{p(w, 7)[0]:.1f}" y2="{p(w, 7)[1]:.1f}" '
                          f'stroke="#6e7781" stroke-width="1.3"/>')
-        if month != prev and w - last_label >= 3:
-            x, y = p(w + 0.15, 7.35)
+        starts = [k for k in range(1, n) if weeks[k]["contributionDays"][0]["date"][:7]
+                  != weeks[k - 1]["contributionDays"][0]["date"][:7]]
+        room = w > 0 or not starts or starts[0] >= 3  # first partial month only if wide enough
+        if month != prev and w - last_label >= 3 and room:
+            # under the front edge: cubes grow upward, so they never cover it
+            t0, t1 = p(w, -0.15), p(w, -0.9)
+            labels.append(f'<line x1="{t0[0]:.1f}" y1="{t0[1]:.1f}" x2="{t1[0]:.1f}" '
+                          f'y2="{t1[1]:.1f}" stroke="#8b949e" stroke-width="1.2"/>')
+            x, y = p(w + 0.2, -1.75)
             name = MONTH_NAMES[int(month[5:7]) - 1]
             labels.append(flat(x, y, name, "start", round(c * 0.75, 1), "#f0f6fc", "600"))
             last_label = w
@@ -247,9 +254,9 @@ def build(data):
     out.append(f'<text x="{px+22}" y="{py+34}" font-size="19" font-weight="700" fill="#f0f6fc">Contributions</text>')
     out.append(f'<text x="{px+22}" y="{py+58}" font-size="14" fill="#8b949e">Last 6 months, one block per day, coloured by language</text>')
     n = len(weeks)
-    c = 23
+    c = 22
     ox = px + (pw - (n * 1.0 + 7 * 0.6 + 2) * c) / 2
-    oy = py + 82 + (7 * 0.5 + 2.0) * c
+    oy = py + 84 + (7 * 0.5 + 2.0) * c
     out.append(board(weeks, day_colors(data["contributionsCollection"]), ox, oy, c))
 
     # legend: which colour is which language
