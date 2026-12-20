@@ -28,4 +28,4 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: "Update 3D contributions"
-          file_pattern: "profile-3d-contrib/* hero.svg"
+          file_pattern: "profile-3d-contrib/* profile-card.svg"
